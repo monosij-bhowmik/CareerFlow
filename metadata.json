@@ -1,0 +1,5 @@
+{
+  "name": "CareerFlow AI",
+  "description": "An AI-powered career agent that optimizes resumes, finds matching roles using Google Search, tailors applications for specific packages, and tracks everything in a spreadsheet-like interface.",
+  "requestFramePermissions": []
+}
